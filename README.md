@@ -55,11 +55,11 @@ noduS combines a quiet home screen with a dedicated notification hub, terminal-s
 
 An animated turntable and cassette music card for Home Assistant.
 
-VinylMatrix follows the active player from a configurable list and offers Vinyl, Minimal, Minimal Small and SL1200 styles in light and dark modes, with Music Assistant playlists, playback, volume and seeking controls when supported. Used regularly in Home Assistant.
+VinylMatrix follows the active player from a configurable list and offers Vinyl, SL1200, Tape Deck and Compact styles in light and dark modes, with a Music Assistant library for Playlists, Albums, Artists and Tracks, shared search, artist/album navigation and playback on the selected destination. Playback, volume and seeking controls follow player capabilities. Existing theme aliases remain supported. Used regularly in Home Assistant.
 
 **Area:** Home Automation<br>
-**Status:** Stable · 1.1.3<br>
-**Distribution:** Home Assistant Marketplace/HACS custom repository · Dashboard card<br>
+**Status:** Stable · 1.2.0<br>
+**Distribution:** Home Assistant Marketplace custom repository · Dashboard card<br>
 **Documentation:** Available
 
 ### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
@@ -70,18 +70,18 @@ AmpMatrix combines a segmented orange LCD, master volume knob with a warm-white 
 
 **Area:** Home Automation<br>
 **Status:** Experimental · 0.3.0<br>
-**Distribution:** HACS custom repository · Dashboard card<br>
+**Distribution:** Home Assistant Marketplace custom repository · Dashboard card<br>
 **Documentation:** Available
 
 ### [ThermoMatrix Card](https://github.com/issu-lab/thermomatrix-card)
 
 A modular LCD-inspired climate card for Home Assistant.
 
-ThermoMatrix provides a compact interface, visual configuration, responsive controls and support for different languages and themes.
+ThermoMatrix provides a compact interface, visual configuration, responsive controls and support for different languages. The display offers state-colored or Classic green LCD styling in light/dark mode, with real dashboard images in the project gallery.
 
 **Area:** Home Automation<br>
 **Status:** Stable · 1.5.1<br>
-**Distribution:** Home Assistant Marketplace/HACS custom repository · Dashboard card<br>
+**Distribution:** Home Assistant Marketplace custom repository · Dashboard card<br>
 **Documentation:** Available
 
 ### [ThermoPilot](https://github.com/issu-lab/thermopilot)
@@ -92,6 +92,7 @@ ThermoPilot combines multiple environment sensors, presets and hardware commands
 
 **Area:** Home Automation<br>
 **Status:** Active Development · 0.3.0<br>
+**Distribution:** Home Assistant Marketplace custom repository · Integration<br>
 **Documentation:** Available
 
 ### [Energy Report](https://github.com/issu-lab/energy-report)
@@ -101,8 +102,8 @@ A native Home Assistant integration for resilient consumption accounting, monthl
 Energy Report supports cumulative-energy sensors, instantaneous power sensors or both, while preserving its ledger across meter resets and replacements.
 
 **Area:** Home Automation · Energy Management<br>
-**Status:** Stable · 1.0.4<br>
-**Distribution:** Home Assistant Marketplace/HACS custom repository · Integration<br>
+**Status:** Stable · 1.1.6<br>
+**Distribution:** Home Assistant Marketplace custom repository · Integration<br>
 **Documentation:** Available
 
 ### [Load Manager](https://github.com/issu-lab/load-manager)
