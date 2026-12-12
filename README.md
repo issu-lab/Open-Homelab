@@ -44,6 +44,26 @@ A compact LCD-inspired climate card for Home Assistant, with visual configuratio
 **Status:** Stable · 1.5.1<br>
 **Distribution:** Home Assistant Marketplace custom repository · Dashboard card
 
+### [ThermoPilot](https://github.com/issu-lab/thermopilot)
+
+A native Home Assistant climate controller that combines sensors, presets and hardware commands, with optional dedicated power feedback. Runs reliably in both of my test sites.
+
+**Area:** Home Automation<br>
+**Status:** Stable in both test sites · 0.3.0 tagged<br>
+**Distribution:** HACS or Home Assistant Marketplace · Custom integration
+
+### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
+
+A compact hi-fi amplifier card for Home Assistant with direct volume, source and EQ controls and optional script presets. Runs reliably in both of my test sites. Marketplace installation and upgrade are separate checks.
+
+**Area:** Home Automation<br>
+**Status:** Stable in both test sites · 0.3.0 published<br>
+**Distribution:** HACS custom repository · Marketplace preparation
+
+---
+
+## Projects in Testing
+
 ### [noduS](https://github.com/issu-lab/nodus)
 
 A minimal Android launcher with a notification hub, terminal-style search, configurable widgets and portable configuration backups. Initial phone trials have taken place. Device validation for this beta is still open.
@@ -51,26 +71,6 @@ A minimal Android launcher with a notification hub, terminal-style search, confi
 **Area:** Mobile · Android<br>
 **Status:** Experimental · 0.1.30 beta<br>
 **Distribution:** GitHub beta
-
----
-
-## Projects in Testing
-
-### [ThermoPilot](https://github.com/issu-lab/thermopilot)
-
-A native Home Assistant climate controller that combines sensors, presets and hardware commands, with optional dedicated power feedback. The project is testing 0.3.1.
-
-**Area:** Home Automation<br>
-**Status:** Active Development · 0.3.1 testing · 0.3.0 tagged<br>
-**Distribution:** HACS or Home Assistant Marketplace · Custom integration
-
-### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
-
-A compact hi-fi amplifier card for Home Assistant with direct volume, source and EQ controls and optional script presets. Chromium simulation checks passed for 0.3.0. Live-device validation and Marketplace installation checks remain open.
-
-**Area:** Home Automation<br>
-**Status:** Experimental · 0.3.0 published · 0.3.1 prepared<br>
-**Distribution:** HACS custom repository · Marketplace preparation
 
 ---
 
