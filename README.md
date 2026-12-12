@@ -1,4 +1,8 @@
-![iSSU Open Homelab](assets/issu-open-homelab-banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/issu-lab/Open-Homelab/main/assets/issu-open-homelab-banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/issu-lab/Open-Homelab/main/assets/issu-open-homelab-banner-light.png">
+  <img src="https://raw.githubusercontent.com/issu-lab/Open-Homelab/main/assets/issu-open-homelab-banner-light.png" alt="iSSU Open Homelab" width="100%">
+</picture>
 
 **Built for my homelab. Shared with the community.**
 
@@ -204,3 +208,15 @@ The priority is not to make every project appear finished. The priority is to ma
 ## License
 
 Unless otherwise stated in an individual repository, projects in the iSSU Open Homelab ecosystem are released under the MIT License.
+
+---
+
+<div align="center">
+
+<a href="https://github.com/issu-lab/Open-Homelab">
+  <img src="https://raw.githubusercontent.com/issu-lab/Open-Homelab/main/assets/issu-open-homelab-badge.png"
+       alt="Explore iSSU Open Homelab"
+       width="480">
+</a>
+
+</div>
