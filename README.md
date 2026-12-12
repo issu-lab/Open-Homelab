@@ -10,6 +10,132 @@ The goal is simple: build practical solutions, document them clearly and share w
 
 ---
 
+## Featured Projects
+
+### [loadManager](https://github.com/issu-lab/loadmanager)
+
+A native Home Assistant integration that sheds and restores configured loads according to power thresholds and priority. Supervised switch, climate and two-load trials passed at Lodi.
+
+**Area:** Home Automation · Energy Management<br>
+**Status:** Stable · 0.1.0<br>
+**Distribution:** Home Assistant Marketplace custom repository · Integration
+
+### [Energy Report](https://github.com/issu-lab/energy-report)
+
+A native Home Assistant integration for consumption tracking, monthly cost reports, forecasts and portable CSV history. It preserves the energy ledger across meter resets and replacements. Production use has been validated.
+
+**Area:** Home Automation · Energy Management<br>
+**Status:** Stable · 1.1.6<br>
+**Distribution:** Home Assistant Marketplace · Integration
+
+### [VinylMatrix Card](https://github.com/issu-lab/vinylmatrix-card)
+
+An animated turntable and cassette card for Home Assistant, with active-player selection and Music Assistant library browsing and playback. Used regularly in Home Assistant.
+
+**Area:** Home Automation<br>
+**Status:** Stable · [1.2.0](https://github.com/issu-lab/vinylmatrix-card/releases/tag/v1.2.0)<br>
+**Distribution:** Marketplace on Home Assistant 2026.11+ · HACS on earlier versions · Custom repository
+
+### [ThermoMatrix Card](https://github.com/issu-lab/thermomatrix-card)
+
+A compact LCD-inspired climate card for Home Assistant, with visual configuration and Classic green or state-colored styling in light and dark modes. Used in my homelab.
+
+**Area:** Home Automation<br>
+**Status:** Stable · 1.5.1<br>
+**Distribution:** Home Assistant Marketplace custom repository · Dashboard card
+
+### [noduS](https://github.com/issu-lab/nodus)
+
+A minimal Android launcher with a notification hub, terminal-style search, configurable widgets and portable configuration backups. Initial phone trials have taken place. Device validation for this beta is still open.
+
+**Area:** Mobile · Android<br>
+**Status:** Experimental · 0.1.30 beta<br>
+**Distribution:** GitHub beta
+
+---
+
+## Projects in Testing
+
+### [ThermoPilot](https://github.com/issu-lab/thermopilot)
+
+A native Home Assistant climate controller that combines sensors, presets and hardware commands, with optional dedicated power feedback. The project is testing 0.3.1.
+
+**Area:** Home Automation<br>
+**Status:** Active Development · 0.3.1 testing · 0.3.0 tagged<br>
+**Distribution:** HACS or Home Assistant Marketplace · Custom integration
+
+### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
+
+A compact hi-fi amplifier card for Home Assistant with direct volume, source and EQ controls and optional script presets. Chromium simulation checks passed for 0.3.0. Live-device validation and Marketplace installation checks remain open.
+
+**Area:** Home Automation<br>
+**Status:** Experimental · 0.3.0 published · 0.3.1 prepared<br>
+**Distribution:** HACS custom repository · Marketplace preparation
+
+---
+
+## Other Projects
+
+### [Matrix Home](https://github.com/issu-lab/matrix-home)
+
+A self-hosted dashboard for organizing and accessing personal services. Used in my homelab.
+
+**Area:** Infrastructure · Docker<br>
+**Status:** Active Development · 1.3.10 documented
+
+### [i3 Matrix](https://github.com/issu-lab/i3-matrix)
+
+A reproducible i3 desktop theme for local and remote sessions, with automatic backups and checksum-verified installation of Matrix-Icons. Used in my homelab.
+
+**Area:** Infrastructure · Linux Desktop<br>
+**Status:** Active Development
+
+### [iSSU Material Dark](https://github.com/issu-lab/issu-material-dark)
+
+A Material Dark theme for Firefox, built around graphite surfaces and restrained contrast.
+
+**Area:** Browser Theme<br>
+**Status:** Stable · 3.0<br>
+**Distribution:** Firefox Add-ons
+
+---
+
+## On Hold and Superseded
+
+### [ESPHome Update](https://github.com/issu-lab/esphome-update)
+
+A Home Assistant automation for sequential ESPHome device and add-on updates. Further work is deferred while I decide what to do with the project.
+
+**Status:** On hold · Status under review
+
+### [Load Manager (AppDaemon)](https://github.com/issu-lab/load-manager)
+
+The original AppDaemon load controller. Its Lodi deployment was retired after the move to [loadManager](https://github.com/issu-lab/loadmanager).
+
+**Status:** Superseded by loadManager
+
+### [IR Thermostat](https://github.com/issu-lab/ir-thermostat)
+
+The earlier AppDaemon controller for stateless infrared devices, retained for reference. Its successor is [ThermoPilot](https://github.com/issu-lab/thermopilot).
+
+**Status:** Superseded by ThermoPilot
+
+---
+
+## In Development
+
+### MikroTik Network Framework
+
+A modular and documented framework for managing MikroTik RouterOS configurations.
+
+The project focuses on structured firewall rules, VLAN segmentation, routing policies and reusable configuration modules.
+
+**Area:** Networking<br>
+**Status:** Active Development<br>
+**Availability:** Coming later
+
+---
+
 ## Project Areas
 
 ### Mobile
@@ -35,149 +161,6 @@ Tools that reduce repetitive work and connect different parts of the infrastruct
 ### Shared Resources
 
 Documentation, templates and common resources used across the iSSU ecosystem.
-
----
-
-## Current Projects
-
-### [noduS](https://github.com/issu-lab/nodus)
-
-A minimal Android launcher built around a notification hub.
-
-noduS combines a quiet home screen with a dedicated notification hub, terminal-style app and contact search, configurable widgets and portable configuration backups. Version 0.1.30 is available as an experimental GitHub beta; device validation remains incomplete and everyday use is not yet recommended.
-
-**Area:** Android · Mobile<br>
-**Status:** Experimental · 0.1.30 Beta<br>
-**Distribution:** GitHub beta<br>
-**Documentation:** Available
-
-### [VinylMatrix Card](https://github.com/issu-lab/vinylmatrix-card)
-
-An animated turntable and cassette music card for Home Assistant.
-
-VinylMatrix follows the active player from a configurable list and offers Vinyl, SL1200, Tape Deck and Compact styles in light and dark modes, with a Music Assistant library for Playlists, Albums, Artists and Tracks, shared search, artist/album navigation and playback on the selected destination. Playback, volume and seeking controls follow player capabilities. Existing theme aliases remain supported. Used regularly in Home Assistant.
-
-**Area:** Home Automation<br>
-**Status:** Stable · 1.2.0<br>
-**Distribution:** Home Assistant Marketplace custom repository · Dashboard card<br>
-**Documentation:** Available
-
-### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
-
-A compact hi-fi amplifier card for Home Assistant, designed to complement VinylMatrix.
-
-AmpMatrix combines a segmented orange LCD, master volume knob with a warm-white power ring, source and EQ selectors, and optional script presets. The device name appears on the front panel. Version 0.3.0 has passed simulated Chromium tests; live validation of the new features remains pending.
-
-**Area:** Home Automation<br>
-**Status:** Experimental · 0.3.0<br>
-**Distribution:** Home Assistant Marketplace custom repository · Dashboard card<br>
-**Documentation:** Available
-
-### [ThermoMatrix Card](https://github.com/issu-lab/thermomatrix-card)
-
-A modular LCD-inspired climate card for Home Assistant.
-
-ThermoMatrix provides a compact interface, visual configuration, responsive controls and support for different languages. The display offers state-colored or Classic green LCD styling in light/dark mode, with real dashboard images in the project gallery.
-
-**Area:** Home Automation<br>
-**Status:** Stable · 1.5.1<br>
-**Distribution:** Home Assistant Marketplace custom repository · Dashboard card<br>
-**Documentation:** Available
-
-### [ThermoPilot](https://github.com/issu-lab/thermopilot)
-
-A native and configurable climate controller for Home Assistant.
-
-ThermoPilot combines multiple environment sensors, presets and hardware commands in reusable thermostat instances, with optional dedicated power feedback for confirmed physical state and manual-operation detection.
-
-**Area:** Home Automation<br>
-**Status:** Active Development · 0.3.0<br>
-**Distribution:** Home Assistant Marketplace custom repository · Integration<br>
-**Documentation:** Available
-
-### [Energy Report](https://github.com/issu-lab/energy-report)
-
-A native Home Assistant integration for resilient consumption accounting, monthly cost reports, forecasts and portable CSV archives.
-
-Energy Report supports cumulative-energy sensors, instantaneous power sensors or both, while preserving its ledger across meter resets and replacements.
-
-**Area:** Home Automation · Energy Management<br>
-**Status:** Stable · 1.1.6<br>
-**Distribution:** Home Assistant Marketplace custom repository · Integration<br>
-**Documentation:** Available
-
-### [Load Manager](https://github.com/issu-lab/load-manager)
-
-An AppDaemon application for managing electrical loads through Home Assistant.
-
-It monitors power usage and automatically controls configured devices, with photovoltaic support, notifications and MQTT discovery.
-
-**Area:** Home Automation · Automation  
-**Status:** Active Development  
-**Documentation:** Available in Italian; revision planned
-
-### [Matrix Home](https://github.com/issu-lab/matrix-home)
-
-A self-hosted dashboard for personal services and homelab applications.
-
-It provides a central interface for organizing and accessing services, with Docker deployment, multiple themes and optional authentication.
-
-**Area:** Infrastructure  
-**Status:** Active Development  
-**Documentation:** Available in Italian; revision planned
-
-### [i3 Matrix](https://github.com/issu-lab/i3-matrix)
-
-A reproducible Matrix-inspired i3 desktop theme for local and remote sessions.
-
-It packages the i3, i3blocks, Rofi, Picom, GTK and terminal configuration used
-in the homelab, with automatic backups and checksum-verified installation of
-the historical Matrix icon theme.
-
-**Area:** Infrastructure · Shared Resources<br>
-**Status:** Active Development<br>
-**Documentation:** Available
-
-### [iSSU Material Dark](https://github.com/issu-lab/issu-material-dark)
-
-A flat Material Dark theme for Mozilla Firefox.
-
-It uses graphite surfaces, restrained contrast and a distraction-free interface, and is distributed through Firefox Add-ons.
-
-**Area:** Shared Resources · Browser Theme<br>
-**Status:** Stable · 3.0<br>
-**Distribution:** Firefox Add-ons<br>
-**Documentation:** Available
-
-### [ESPHome Update](https://github.com/issu-lab/esphome-update)
-
-A Home Assistant automation for sequential ESPHome updates.
-
-It installs available ESPHome device and add-on updates in a controlled sequence, with optional notifications and reusable configuration.
-
-**Area:** Home Automation · Automation<br>
-**Status:** Active Development<br>
-**Documentation:** Available
-
-### [IR Thermostat](https://github.com/issu-lab/ir-thermostat)
-
-An archived AppDaemon climate controller for stateless infrared devices.
-
-It uses power consumption as real-world feedback to verify commands, detect external operation and keep Home Assistant synchronized with the controlled device. It has been superseded by [ThermoPilot](https://github.com/issu-lab/thermopilot) and remains available for reference.
-
-**Area:** Home Automation · Automation<br>
-**Status:** Archived · Superseded by ThermoPilot<br>
-**Documentation:** Historical reference
-
-### MikroTik Network Framework
-
-A modular and documented framework for managing MikroTik RouterOS configurations.
-
-The project focuses on structured firewall rules, VLAN segmentation, routing policies and reusable configuration modules.
-
-**Area:** Networking  
-**Status:** Active Development  
-**Availability:** Coming later
 
 ---
 
